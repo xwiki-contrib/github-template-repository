@@ -2,7 +2,7 @@
 
 (project description).
 
-* Project Lead: [(name)](https://www.xwiki.org/xwiki/bin/view/XWiki/(profile id on xwiki.org))
+* Committers: see [xwiki-committers](https://github.com/xwiki/xwiki-committers/blob/master/xwiki-contrib.yaml)
 * Documentation & Downloads: [Documentation & Download](https://extensions.xwiki.org/xwiki/bin/view/Extension/(extension name)))
 * [Issue Tracker](https://jira.xwiki.org/browse/(jira id)
 * Communication: [Forum](https://forum.xwiki.org/), [Chat](https://dev.xwiki.org/xwiki/bin/view/Community/Chat)
